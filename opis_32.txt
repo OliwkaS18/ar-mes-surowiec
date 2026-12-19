@@ -1,0 +1,9 @@
+Projekt 32
+Układ: wspornik, obciążenie ciągłe na górnej powierzchni
+Wymiary: L = 140 mm (x), B = 10 mm (y), H = 14 mm (z)
+Materiał: stal S235 (E = 210000 MPa, ν = 0.3, granica plastyczności ok. 235 MPa)
+Obciążenie: F = 500 N (łącznie, rozłożone)
+Utwierdzenie: ściana x = 0
+Kolor: naprężenie zredukowane von Misesa σ_vm [MPa], zakres w legenda_32.png
+Plik odkształcony: przemieszczenia powiększone ×50
+Jednostki w plikach .ply: milimetry (w Blenderze skala 0.001)
